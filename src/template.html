@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6efe2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ogTitle}}">
+<meta property="og:description" content="{{ogDescription}}">
+<link rel="alternate" hreflang="{{altLang}}" href="{{altPath}}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23b8985a'/%3E%3Ctext x='16' y='21' font-family='Georgia' font-style='italic' font-size='13' text-anchor='middle' fill='%23fffaf0'%3EA%26D%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/cormorant-garamond-latin-500-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/invite.css">
+</head>
+<body class="lang-{{lang}} is-locked">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M3.5 10h17M8 3.5v3M16 3.5v3" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="12" cy="14.8" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 7v5.2l3.4 2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-hotel" viewBox="0 0 24 24"><path d="M5 20.5V6.5L12 3.5l7 3v14M3.5 20.5h17M9 9.5h1.6M13.4 9.5H15M9 13h1.6M13.4 13H15M10.5 20.5v-3.2h3v3.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-hall" viewBox="0 0 24 24"><path d="M12 20.5c-3.4-1.2-5.5-3.9-5.5-7 0-1.9.8-3.3 2-4.3M12 20.5c3.4-1.2 5.5-3.9 5.5-7 0-1.9-.8-3.3-2-4.3M12 20.5V9.2M12 9.2c-1.6-1.3-1.6-3.7 0-5.2 1.6 1.5 1.6 3.9 0 5.2z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s6.5-5.6 6.5-11a6.5 6.5 0 0 0-13 0C5.5 15.4 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24"><path d="M20 4 4.5 10.4l6.3 2.5 2.5 6.3L20 4z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 6.2v11.6L18 12 8.5 6.2z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 6.5v11M16 6.5v11" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="orn" viewBox="0 0 120 14"><path d="M2 7h42M76 7h42" stroke="currentColor" stroke-width=".8" stroke-linecap="round"/><path d="M60 1.5c2 2.4 2 8.6 0 11-2-2.4-2-8.6 0-11zM52 7c3-2.8 6-2.8 8 0-2 2.8-5 2.8-8 0zM68 7c-3-2.8-6-2.8-8 0 2 2.8 5 2.8 8 0z" fill="none" stroke="currentColor" stroke-width=".9" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ 1. ENVELOPE ============ -->
+<div class="env-screen" id="envScreen">
+  <div class="env-bg" aria-hidden="true">
+    <img class="env-rose env-rose--tl" src="../assets/img/bouquet-corner.webp" alt="" width="570" height="566" decoding="async">
+    <img class="env-rose env-rose--br" src="../assets/img/bouquet-corner.webp" alt="" width="570" height="566" decoding="async">
+    {{fairyLights}}
+  </div>
+  <div class="env-stage">
+    <button type="button" class="envelope" id="envelope" aria-label="{{envLabel}}">
+      <span class="env-shadow" aria-hidden="true"></span>
+      <span class="env-back" aria-hidden="true"></span>
+      <span class="env-letter" aria-hidden="true">
+        <span class="letter-frame"></span>
+        <img src="../assets/img/rose.webp" alt="" width="349" height="372" class="letter-rose">
+      </span>
+      <span class="env-front" aria-hidden="true">
+        <svg class="folds" viewBox="0 0 100 70" preserveAspectRatio="none"><path d="M0 70 50 39.5 100 70M0 0 50 39.5 100 0" fill="none" stroke="rgba(138,106,48,.22)" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+        <span class="cover-initials">A <span class="cover-amp">&amp;</span> D</span>
+      </span>
+      <span class="env-flap" aria-hidden="true">
+        <span class="face face-front"><svg viewBox="0 0 100 58" preserveAspectRatio="none"><path d="M0 0 50 58 100 0" fill="none" stroke="#b8985a" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/><path d="M3.2 0 50 52.6 96.8 0" fill="none" stroke="rgba(184,152,90,.55)" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></span>
+        <span class="face face-back"><svg viewBox="0 0 100 58" preserveAspectRatio="none"><path d="M0 0 50 58 100 0" fill="none" stroke="#b8985a" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg></span>
+      </span>
+      <span class="env-seal" aria-hidden="true">{{sealSvg}}</span>
+    </button>
+    <p class="env-hint" id="envHint">{{envHint}}</p>
+  </div>
+</div>
+
+<!-- ============ MAIN ============ -->
+<div class="page-bg" aria-hidden="true">{{fairyLightsPage}}</div>
+
+<main id="main" class="main" inert tabindex="-1">
+
+  <!-- 2. INVITATION -->
+  <section class="hero" aria-labelledby="names">
+    <div class="arch">
+      <span class="arch-leg arch-leg--l"></span><span class="arch-leg arch-leg--r"></span>
+      <div class="arch-inner">
+        <figure class="verse reveal">
+          <blockquote lang="ar" dir="rtl" class="verse-text">رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا</blockquote>
+          <figcaption class="verse-ref">{{verseRef}}</figcaption>
+        </figure>
+        <svg class="orn reveal" aria-hidden="true"><use href="#orn"/></svg>
+        <p class="tag reveal">{{tag}}</p>
+        <h1 class="names reveal" id="names" aria-label="{{namesLabel}}">{{names}}</h1>
+        <p class="message reveal">{{message1}}</p>
+        <p class="message reveal">{{message2}}</p>
+      </div>
+      <img class="arch-flowers" src="../assets/img/arch-top.webp" alt="" width="1100" height="800" decoding="async">
+      <img class="arch-base" src="../assets/img/bouquet-bottom.webp" alt="" width="1117" height="461" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <!-- 3. EVENT DETAILS -->
+  <section class="section event" id="details" aria-labelledby="ev-h">
+    <div class="card reveal">
+      <p class="eyebrow">{{evEyebrow}}</p>
+      <h2 id="ev-h" class="h2">{{evHeading}}</h2>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+      <dl class="facts">
+        <div class="fact"><dt><svg aria-hidden="true"><use href="#i-cal"/></svg>{{lblDate}}</dt><dd><time datetime="2027-02-05">{{valDate}}</time></dd></div>
+        <div class="fact"><dt><svg aria-hidden="true"><use href="#i-clock"/></svg>{{lblTime}}</dt><dd><time datetime="18:00">{{valTime}}</time></dd></div>
+        <div class="fact"><dt><svg aria-hidden="true"><use href="#i-hotel"/></svg>{{lblVenue}}</dt><dd>{{valVenue}}</dd></div>
+        <div class="fact"><dt><svg aria-hidden="true"><use href="#i-hall"/></svg>{{lblHall}}</dt><dd>{{valHall}}</dd></div>
+        <div class="fact fact--wide"><dt><svg aria-hidden="true"><use href="#i-pin"/></svg>{{lblLocation}}</dt><dd>{{valLocation}}</dd></div>
+      </dl>
+      <div class="actions">
+        <a class="btn btn-primary" id="btnDirections" href="{{directionsUrl}}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-nav"/></svg><span>{{btnDirections}}</span></a>
+        <a class="btn btn-ghost" id="btnCalendar" href="{{calendarUrl}}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-cal"/></svg><span>{{btnCalendar}}</span></a>
+      </div>
+      <p class="fine"><a id="linkPin" href="{{mapsShortLink}}" target="_blank" rel="noopener noreferrer">{{pinLink}}</a><span class="dot" aria-hidden="true">·</span><a id="linkIcs" href="#" download="aly-doaa-engagement.ics">{{icsLink}}</a></p>
+    </div>
+  </section>
+
+  <!-- 4. COUNTDOWN -->
+  <section class="section countdown" aria-labelledby="cd-h">
+    <h2 id="cd-h" class="h2 reveal">{{cdHeading}}</h2>
+    <div class="cd reveal" id="cd" role="timer" aria-live="off">
+      <div class="cd-cell"><span class="cd-num" id="cdD">0</span><span class="cd-lbl">{{cdDays}}</span></div>
+      <div class="cd-cell"><span class="cd-num" id="cdH">0</span><span class="cd-lbl">{{cdHours}}</span></div>
+      <div class="cd-cell"><span class="cd-num" id="cdM">0</span><span class="cd-lbl">{{cdMinutes}}</span></div>
+      <div class="cd-cell"><span class="cd-num" id="cdS">0</span><span class="cd-lbl">{{cdSeconds}}</span></div>
+    </div>
+    <p class="cd-zero" id="cdZero" hidden></p>
+    <p class="sr-only" id="cdSr" aria-live="polite"></p>
+  </section>
+
+  <!-- 5. RSVP -->
+  <section class="section rsvp" id="rsvp" aria-labelledby="rsvp-h">
+    <div class="card reveal">
+      <p class="eyebrow">{{rsvpEyebrow}}</p>
+      <h2 id="rsvp-h" class="h2">{{rsvpHeading}}</h2>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+      <p class="rsvp-intro">{{rsvpIntro}}</p>
+
+      <form id="rsvpForm" novalidate autocomplete="on">
+        <div class="field">
+          <label for="rsvpName">{{lblName}}</label>
+          <input id="rsvpName" name="name" type="text" inputmode="text" autocomplete="name" autocapitalize="words" enterkeyhint="done" maxlength="80" required placeholder="{{phName}}" aria-describedby="errName">
+          <p class="err" id="errName" role="alert" hidden></p>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label>Website <input type="text" name="website" id="rsvpWebsite" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <fieldset class="field choices" aria-describedby="errAttend">
+          <legend>{{legendAttend}}</legend>
+          <label class="choice"><input type="radio" name="attending" value="yes"><span class="choice-box"><svg aria-hidden="true"><use href="#i-check"/></svg><span>{{optYes}}</span></span></label>
+          <label class="choice"><input type="radio" name="attending" value="no"><span class="choice-box"><svg aria-hidden="true"><use href="#i-check"/></svg><span>{{optNo}}</span></span></label>
+          <p class="err" id="errAttend" role="alert" hidden></p>
+        </fieldset>
+        <button class="btn btn-primary btn-block" id="rsvpSubmit" type="submit"><span class="spinner" aria-hidden="true"></span><span id="rsvpSubmitLabel">{{btnSend}}</span></button>
+        <p class="form-msg" id="formError" role="alert" hidden></p>
+      </form>
+
+      <div class="rsvp-done" id="rsvpDone" role="status" aria-live="polite" tabindex="-1" hidden>
+        <span class="done-mark"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
+        <h3 class="done-title" id="doneTitle"></h3>
+        <p class="done-text" id="doneText"></p>
+        <button type="button" class="link-btn" id="rsvpAgain"></button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+    <p class="foot-line">{{footerLine}}</p>
+    <p class="foot-names">{{names}}</p>
+    <a class="lang-link" href="{{altPath}}" hreflang="{{altLang}}" lang="{{altLang}}">{{altLabel}}</a>
+  </footer>
+</main>
+
+<!-- music -->
+<audio id="bgm" src="../assets/audio/romantic-piano.mp3" loop preload="none" playsinline></audio>
+<div class="music" id="musicWrap" hidden>
+  <p class="music-toast" id="musicToast" hidden></p>
+  <button type="button" class="music-btn" id="musicBtn" aria-pressed="false" aria-label="{{musicOff}}">
+    <svg class="ic-play" aria-hidden="true"><use href="#i-play"/></svg><svg class="ic-pause" aria-hidden="true"><use href="#i-pause"/></svg>
+    <span class="music-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+</div>
+
+<script type="application/json" id="i18n">{{i18nJson}}</script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/lib.js"></script>
+<script src="../assets/js/invite.js"></script>
+</body>
+</html>

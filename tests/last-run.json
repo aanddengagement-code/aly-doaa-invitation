@@ -1,0 +1,386 @@
+[
+ {
+  "ok": true,
+  "name": "en: lang/dir attributes",
+  "info": "en/ltr"
+ },
+ {
+  "ok": true,
+  "name": "en: envelope cover shows only \"A & D\"",
+  "info": "\"A & D\""
+ },
+ {
+  "ok": true,
+  "name": "en: cover initials italic serif",
+  "info": "\"Cormorant Garamond\", \"Times New Roman\", serif | italic"
+ },
+ {
+  "ok": true,
+  "name": "en: Quranic verse exact"
+ },
+ {
+  "ok": true,
+  "name": "en: no WhatsApp references"
+ },
+ {
+  "ok": true,
+  "name": "en: no console/page errors or failed requests",
+  "info": ""
+ },
+ {
+  "ok": true,
+  "name": "en: envelope tap unlocks page",
+  "info": "{\"locked\":false,\"inert\":false,\"hidden\":true,\"name\":\"\\\"Cormorant Garamond\\\", \\\"Times New Roman\\\", serif|italic\"}"
+ },
+ {
+  "ok": true,
+  "name": "en: names typeface",
+  "info": "\"Cormorant Garamond\", \"Times New Roman\", serif|italic"
+ },
+ {
+  "ok": true,
+  "name": "en: directions URL",
+  "info": "https://www.google.com/maps/dir/?api=1&destination=Tiba%20Rose%20Hotel%2C%20Fifth%20Settlement%2C%20New%20Cairo%2C%20Egypt&travelmode=driving"
+ },
+ {
+  "ok": true,
+  "name": "en: Google Calendar URL (18:00-22:00 Africa/Cairo)",
+  "info": "Aly & Doaa Engagement Celebration"
+ },
+ {
+  "ok": true,
+  "name": "en: venue pin link is the supplied short link"
+ },
+ {
+  "ok": true,
+  "name": "en: .ics fallback download (16:00Z = 18:00 Cairo)"
+ },
+ {
+  "ok": true,
+  "name": "en: Get Directions opens Google Maps in new tab",
+  "info": "https://www.google.com/maps/dir/?api=1&destination=Tiba%20Rose%20Hotel%2C%20Fifth%20Settle"
+ },
+ {
+  "ok": true,
+  "name": "en: Add to Calendar opens Google Calendar in new tab"
+ },
+ {
+  "ok": true,
+  "name": "en: countdown matches 2027-02-05 18:00 Cairo",
+  "info": "55:20:09:49 vs 4824588s"
+ },
+ {
+  "ok": true,
+  "name": "en: countdown ticks every second"
+ },
+ {
+  "ok": true,
+  "name": "ar: lang/dir attributes",
+  "info": "ar/rtl"
+ },
+ {
+  "ok": true,
+  "name": "ar: envelope cover shows only \"A & D\"",
+  "info": "\"A & D\""
+ },
+ {
+  "ok": true,
+  "name": "ar: cover initials italic serif",
+  "info": "\"Cormorant Garamond\", \"Times New Roman\", serif | italic"
+ },
+ {
+  "ok": true,
+  "name": "ar: Quranic verse exact"
+ },
+ {
+  "ok": true,
+  "name": "ar: no WhatsApp references"
+ },
+ {
+  "ok": true,
+  "name": "ar: no console/page errors or failed requests",
+  "info": ""
+ },
+ {
+  "ok": true,
+  "name": "ar: envelope tap unlocks page",
+  "info": "{\"locked\":false,\"inert\":false,\"hidden\":true,\"name\":\"\\\"Aref Ruqaa\\\", Amiri, serif|normal\"}"
+ },
+ {
+  "ok": true,
+  "name": "ar: names typeface",
+  "info": "\"Aref Ruqaa\", Amiri, serif|normal"
+ },
+ {
+  "ok": true,
+  "name": "ar: directions URL",
+  "info": "https://www.google.com/maps/dir/?api=1&destination=Tiba%20Rose%20Hotel%2C%20Fifth%20Settlement%2C%20New%20Cairo%2C%20Egypt&travelmode=driving"
+ },
+ {
+  "ok": true,
+  "name": "ar: Google Calendar URL (18:00-22:00 Africa/Cairo)",
+  "info": "حفل خطوبة علي ودعاء"
+ },
+ {
+  "ok": true,
+  "name": "ar: venue pin link is the supplied short link"
+ },
+ {
+  "ok": true,
+  "name": "ar: .ics fallback download (16:00Z = 18:00 Cairo)"
+ },
+ {
+  "ok": true,
+  "name": "ar: Get Directions opens Google Maps in new tab",
+  "info": "https://www.google.com/maps/dir/?api=1&destination=Tiba%20Rose%20Hotel%2C%20Fifth%20Settle"
+ },
+ {
+  "ok": true,
+  "name": "ar: Add to Calendar opens Google Calendar in new tab"
+ },
+ {
+  "ok": true,
+  "name": "ar: countdown matches 2027-02-05 18:00 Cairo",
+  "info": "٥٥:٢٠:٩:٤٢ vs 4824581s"
+ },
+ {
+  "ok": true,
+  "name": "ar: countdown ticks every second"
+ },
+ {
+  "ok": true,
+  "name": "en: countdown at/after start shows message, no negatives",
+  "info": "Today is our day — we can’t wait to celebrate with you!"
+ },
+ {
+  "ok": true,
+  "name": "en: countdown flips to message when reaching zero"
+ },
+ {
+  "ok": true,
+  "name": "ar: countdown at/after start shows message, no negatives",
+  "info": "النهارده يومنا — مستنيينكم تفرحوا معانا!"
+ },
+ {
+  "ok": true,
+  "name": "ar: countdown flips to message when reaching zero"
+ },
+ {
+  "ok": true,
+  "name": "en: music starts on envelope tap and UI reflects real state",
+  "info": "{\"paused\":false,\"t\":4.572604,\"pressed\":\"true\"}"
+ },
+ {
+  "ok": true,
+  "name": "en: pause button pauses"
+ },
+ {
+  "ok": true,
+  "name": "en: play button resumes"
+ },
+ {
+  "ok": true,
+  "name": "en: music not restarted while scrolling"
+ },
+ {
+  "ok": true,
+  "name": "en: blocked autoplay -> prompt shown, UI NOT pretending to play",
+  "info": "[false,\"false\"]"
+ },
+ {
+  "ok": true,
+  "name": "ar: music starts on envelope tap and UI reflects real state",
+  "info": "{\"paused\":false,\"t\":4.581432,\"pressed\":\"true\"}"
+ },
+ {
+  "ok": true,
+  "name": "ar: pause button pauses"
+ },
+ {
+  "ok": true,
+  "name": "ar: play button resumes"
+ },
+ {
+  "ok": true,
+  "name": "ar: music not restarted while scrolling"
+ },
+ {
+  "ok": true,
+  "name": "ar: blocked autoplay -> prompt shown, UI NOT pretending to play",
+  "info": "[false,\"false\"]"
+ },
+ {
+  "ok": true,
+  "name": "en: empty submission blocked with messages, nothing sent"
+ },
+ {
+  "ok": true,
+  "name": "en: RSVP -> exactly one email request (double-tap safe)",
+  "info": "requests=1"
+ },
+ {
+  "ok": "38faec38-afec-4b60-9901-8e84ad397d16",
+  "name": "en: email subject/recipient/body/auth/idempotency",
+  "info": "Aly & Doaa – New Engagement RSVP"
+ },
+ {
+  "ok": true,
+  "name": "en: success message shown only after server confirmed",
+  "info": "Your reply has reached us — we’re so happy you’ll be there."
+ },
+ {
+  "ok": true,
+  "name": "en: no secrets in frontend"
+ },
+ {
+  "ok": true,
+  "name": "ar: empty submission blocked with messages, nothing sent"
+ },
+ {
+  "ok": true,
+  "name": "ar: RSVP -> exactly one email request (double-tap safe)",
+  "info": "requests=1"
+ },
+ {
+  "ok": "ad3b25c6-f792-489d-be06-df760274f9ba",
+  "name": "ar: email subject/recipient/body/auth/idempotency",
+  "info": "Aly & Doaa – New Engagement RSVP"
+ },
+ {
+  "ok": true,
+  "name": "ar: success message shown only after server confirmed",
+  "info": "ردّك وصلنا، وفرحانين جدًا إنك هتكون معانا."
+ },
+ {
+  "ok": true,
+  "name": "ar: no secrets in frontend"
+ },
+ {
+  "ok": true,
+  "name": "RSVP email service rejects (500): error shown, NO success, form re-enabled",
+  "info": "We couldn’t send your reply. Please check your connection and try again."
+ },
+ {
+  "ok": true,
+  "name": "RSVP no API key configured: error shown, NO success, form re-enabled",
+  "info": "The reply service isn’t available right now. Please try again a little later."
+ },
+ {
+  "ok": true,
+  "name": "ar: network failure -> error, no success"
+ },
+ {
+  "ok": true,
+  "name": "en: loading state while submitting",
+  "info": "true Sending…"
+ },
+ {
+  "ok": true,
+  "name": "API rejects empty name server-side",
+  "info": "status 400"
+ },
+ {
+  "ok": true,
+  "name": "API honeypot sends nothing"
+ },
+ {
+  "ok": true,
+  "name": "layout en @375: no horizontal overflow",
+  "info": "closed=0 open=0 offenders="
+ },
+ {
+  "ok": true,
+  "name": "layout en @375: tap targets >= 44px",
+  "info": "small=0"
+ },
+ {
+  "ok": true,
+  "name": "layout ar @375: no horizontal overflow",
+  "info": "closed=0 open=0 offenders="
+ },
+ {
+  "ok": true,
+  "name": "layout ar @375: tap targets >= 44px",
+  "info": "small=0"
+ },
+ {
+  "ok": true,
+  "name": "layout en @390: no horizontal overflow",
+  "info": "closed=0 open=0 offenders="
+ },
+ {
+  "ok": true,
+  "name": "layout en @390: tap targets >= 44px",
+  "info": "small=0"
+ },
+ {
+  "ok": true,
+  "name": "layout ar @390: no horizontal overflow",
+  "info": "closed=0 open=0 offenders="
+ },
+ {
+  "ok": true,
+  "name": "layout ar @390: tap targets >= 44px",
+  "info": "small=0"
+ },
+ {
+  "ok": true,
+  "name": "layout en @430: no horizontal overflow",
+  "info": "closed=0 open=0 offenders="
+ },
+ {
+  "ok": true,
+  "name": "layout en @430: tap targets >= 44px",
+  "info": "small=0"
+ },
+ {
+  "ok": true,
+  "name": "layout ar @430: no horizontal overflow",
+  "info": "closed=0 open=0 offenders="
+ },
+ {
+  "ok": true,
+  "name": "layout ar @430: tap targets >= 44px",
+  "info": "small=0"
+ },
+ {
+  "ok": true,
+  "name": "layout en @768: no horizontal overflow",
+  "info": "closed=0 open=0 offenders="
+ },
+ {
+  "ok": true,
+  "name": "layout en @768: tap targets >= 44px",
+  "info": "small=0"
+ },
+ {
+  "ok": true,
+  "name": "layout ar @768: no horizontal overflow",
+  "info": "closed=0 open=0 offenders="
+ },
+ {
+  "ok": true,
+  "name": "layout ar @768: tap targets >= 44px",
+  "info": "small=0"
+ },
+ {
+  "ok": true,
+  "name": "layout en @1366: no horizontal overflow",
+  "info": "closed=0 open=0 offenders="
+ },
+ {
+  "ok": true,
+  "name": "layout en @1366: tap targets >= 44px",
+  "info": "small=0"
+ },
+ {
+  "ok": true,
+  "name": "layout ar @1366: no horizontal overflow",
+  "info": "closed=0 open=0 offenders="
+ },
+ {
+  "ok": true,
+  "name": "layout ar @1366: tap targets >= 44px",
+  "info": "small=0"
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "aly-doaa-engagement-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aly & Doaa engagement invitation — separate English (/en/) and Arabic (/ar/) sites with a Resend-backed RSVP.",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js",
+    "test": "node tests/run.js"
+  },
+  "engines": { "node": ">=18" }
+}
